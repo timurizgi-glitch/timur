@@ -35,10 +35,13 @@ icp:
     - "Lojistik ve Taşımacılık"
   company_size: "0-100 employees"
   titles:
-    - "VP Marketing"
-    - "Head of Growth"
-    - "CMO"
-    - "Director of Marketing"
+    - "Genel Müdür"
+    - "Üretim Müdürü"
+    - "Operasyon Müdürü"
+    - "Satış Müdürü"
+    - "BT Müdürü"
+    - "Finans Müdürü"
+    - "İK Müdürü"
   # Priority order matters: the first entry is Sellbird's primary region, and
   # discovery runs the entries in this order. Samsun first, then the rest of
   # the Black Sea region, then the rest of Turkey, largest to smallest by
