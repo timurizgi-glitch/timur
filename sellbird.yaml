@@ -29,8 +29,10 @@ product:
 
 icp:
   industries:
-    - "SaaS"
-    - "Marketing Agency"
+    - "Üretim / İmalat"
+    - "Toptan ve Dağıtım"
+    - "Saha Hizmetleri ve Bakım"
+    - "Lojistik ve Taşımacılık"
   company_size: "10-200 employees"
   titles:
     - "VP Marketing"
