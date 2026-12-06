@@ -131,7 +131,15 @@ icp:
   # Roles that signal a company is in-market RIGHT NOW (a company hiring a
   # "Head of Growth" is shopping for growth tooling). Used for careers-page
   # scanning and job-board discovery. Empty = fall back to titles above.
-  hiring_signals: []
+  hiring_signals:
+    - "ERP Uzmanı"
+    - "Üretim Planlama Uzmanı"
+    - "Üretim Planlama Mühendisi"
+    - "Bordro Uzmanı"
+    - "Saha Satış Temsilcisi"
+    - "CRM Uzmanı"
+    - "Stok ve Depo Sorumlusu"
+    - "Muhasebe Uzmanı"
 
 channels:
   email:
